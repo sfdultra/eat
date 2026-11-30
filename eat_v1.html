@@ -834,7 +834,7 @@ const catL=k=>t(CATS[k]||""), grpL=k=>t(GROUPS[k]||GROUPS.custom), mealL=k=>t(ME
 let LASTVIEW="";
 function renderChrome(){
   document.documentElement.lang=LANG;document.title=t("План питания — калории, продукты, свои блюда");
-  $("#top").innerHTML=`<div class="brand">🥗 ${t("План питания")} <small style="color:var(--acc)">v2</small><span class="sub">${t("собирайте день из продуктов и блюд · калории и БЖУ · список покупок")}</span></div>
+  $("#top").innerHTML=`<div class="brand">🥗 ${t("План питания")} <small style="color:var(--acc)">v1</small><span class="sub">${t("собирайте день из продуктов и блюд · калории и БЖУ · список покупок")}</span></div>
   <div class="actions">
     <div class="seg mini" title="${t("Язык")}"><button data-a="lang" data-v="ru" class="${LANG==="ru"?"on":""}">RU</button><button data-a="lang" data-v="en" class="${LANG==="en"?"on":""}">EN</button></div>
     <button data-a="theme" class="iconbtn" title="${t("Светлая / тёмная тема")}">${curTheme()==="dark"?"☀️":"🌙"}</button>
